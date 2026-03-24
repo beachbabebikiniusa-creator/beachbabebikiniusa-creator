@@ -1,16 +1,21 @@
-## Hi there 👋
+# Beach Babe Bikini 👙
 
-<!--
-**beachbabebikiniusa-creator/beachbabebikiniusa-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Shop **trendy bikinis, swimsuits, and women’s clothing** designed for bold, statement style.
 
-Here are some ideas to get you started:
+## 🔥 Shop Swimwear
+👉 [Shop Women’s Swimwear](https://beachbabebikini.com/product-category/swimsuits-for-women/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👙 Shop Bikinis
+👉 [Explore Bikinis for Women](https://beachbabebikini.com/product-category/swimsuits-for-women/bikinis-for-women/)
+
+## ✨ New Arrivals
+👉 [Shop New Arrivals](https://beachbabebikini.com/new-arrivals/)
+
+## 💖 Women’s Clothing
+👉 [Browse Women’s Clothing](https://beachbabebikini.com/product-category/womens-clothing/)
+
+---
+
+Discover **high cut bikinis, triangle bikinis, barely there bikinis, and statement swimwear** for every body type.
+
+Explore bold beachwear, summer outfits, and trend-forward styles designed to stand out.
